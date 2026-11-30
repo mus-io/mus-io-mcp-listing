@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.mus/instruments",
+  "title": "mus.io",
+  "description": "Recorded Musio instruments your agent plays, mixes and masters into audio and sheet music.",
+  "version": "1.0.0",
+  "websiteUrl": "https://mus.io",
+  "repository": { "url": "https://github.com/mus-io/mus-io-mcp-listing", "source": "github" },
+  "icons": [
+    { "src": "https://mus.io/favicon-512.png", "mimeType": "image/png", "sizes": ["512x512"] },
+    { "src": "https://mus.io/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://mus.io/mcp" }
+  ]
+}
