@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mus-io",
+  "displayName": "mus.io",
+  "version": "1.0.0",
+  "description": "Musical instruments for agents. Your agent writes the parts and mus.io plays them on 3,509 recorded instruments, then mixes and masters the result and sends back audio and sheet music. Every sound is a recording of a real instrument. Remote MCP server at https://mus.io/mcp; sign in with your musio.com account.",
+  "author": {
+    "name": "Musio",
+    "email": "support@musio.com",
+    "url": "https://mus.io"
+  },
+  "homepage": "https://mus.io",
+  "repository": "https://github.com/mus-io/mus-io-mcp-listing",
+  "license": "MIT",
+  "keywords": ["mcp", "music", "audio", "instruments", "sheet-music", "musio", "mus.io"],
+  "logo": "assets/logo-512.png"
+}
