@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "mus-io",
+  "displayName": "mus.io",
+  "version": "1.0.0",
+  "description": "Musical Instruments for Agents. Your agent writes the parts and mus.io plays them on 3,509 recorded instruments, then sends back audio and sheet music.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Write a short melody and have mus.io play it on a solo cello",
+    "Score a 30 second cue for strings, brass and choir and send me the audio and sheet music",
+    "Find a warm acoustic guitar in mus.io and play a simple chord progression on it"
+  ],
+  "author": {
+    "name": "Musio",
+    "url": "https://mus.io"
+  },
+  "homepage": "https://mus.io/agents.md",
+  "repository": "https://github.com/mus-io/mus-io-mcp-listing",
+  "license": "MIT",
+  "keywords": ["music", "instruments", "audio", "sheet-music", "musicxml", "orchestral", "composition", "mcp"]
+}

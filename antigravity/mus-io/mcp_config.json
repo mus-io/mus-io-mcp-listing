@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "instruments": {
+      "serverUrl": "https://mus.io/mcp"
+    }
+  }
+}
